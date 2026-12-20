@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This year's trip — Family Trip Reveal</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var passed = sessionStorage.getItem("tripReveal.passed");
+        var graded = sessionStorage.getItem("tripReveal.graded");
+        if (graded !== "true" || passed !== "true") {
+          location.replace("index.html");
+        }
+      } catch (error) {
+        location.replace("index.html");
+      }
+    })();
+  </script>
+</head>
+<body data-page="reveal">
+  <main class="wrap" id="reveal-content" hidden>
+    <header class="hero">
+      <div class="badge">Reveal</div>
+      <h1>This year's trip is San Diego</h1>
+      <p class="tagline">You solved every question.</p>
+    </header>
+
+    <section class="card">
+      <div
+        data-slideshow
+        data-photos='["./assets/reveal/01-la-jolla-beach.jpg","./assets/reveal/02-downtown-san-diego-skyline.jpg","./assets/reveal/03-coronado-beach.jpg","./assets/reveal/04-la-jolla-shores.jpg","./assets/reveal/05-hotel-del-coronado.jpg"]'
+        data-alt="San Diego vacation photos"
+      ></div>
+      <p>Pack your bags. This year's family trip is San Diego.</p>
+      <div class="nav">
+        <a class="btn" href="index.html" data-restart="index.html">Start over</a>
+        <a class="btn accent" href="./CREDITS.md">Photo credits</a>
+      </div>
+    </section>
+
+    <section class="card credits">
+      <h2>Photo credits</h2>
+      <p class="muted">Reveal photos are from Wikimedia Commons. Full details are in <a href="./CREDITS.md">CREDITS.md</a>.</p>
+      <ul>
+        <li>La Jolla beach — Sergiy Galyonkin, CC BY-SA 4.0</li>
+        <li>Downtown San Diego skyline — Erin Asadourian, CC BY 4.0</li>
+        <li>Coronado Beach — Antony-22, CC BY-SA 4.0</li>
+        <li>La Jolla Shores — Don Ramey Logan, CC BY-SA 4.0</li>
+        <li>Hotel del Coronado — Beyond My Ken, CC BY-SA 4.0 / GFDL</li>
+      </ul>
+    </section>
+  </main>
+  <script src="./assets/slideshow.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

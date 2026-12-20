@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Result — Family Trip Reveal</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body data-page="result">
+  <main class="wrap">
+    <header class="hero">
+      <div class="badge">Result</div>
+      <h1>Family Trip Reveal</h1>
+      <p class="tagline">Your answers have been checked.</p>
+    </header>
+
+    <section class="card">
+      <p id="result-status">Checking your answers…</p>
+      <div id="result-pass" hidden>
+        <p>You solved every question.</p>
+        <div class="nav">
+          <span></span>
+          <a class="btn accent" href="reveal.html">See this year's trip</a>
+        </div>
+      </div>
+      <div id="result-fail" hidden>
+        <p>Not every answer was correct. The destination stays hidden until all 13 questions are right.</p>
+        <div class="nav">
+          <span></span>
+          <button class="btn accent" type="button" data-restart="index.html">Try again</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
