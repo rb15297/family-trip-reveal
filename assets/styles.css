@@ -146,14 +146,15 @@ a { color: var(--primary); }
   position: relative;
   overflow: hidden;
   border-radius: 0.85rem;
-  background: var(--primary-dark);
+  background: #111;
   aspect-ratio: 4 / 3;
   margin: 0 0 1rem;
+  border: 3px solid rgba(255, 255, 255, 0.22);
 }
 
 .slideshow-stage {
   position: absolute;
-  inset: 0;
+  inset: 0.65rem;
 }
 
 .slideshow-slide {
@@ -161,7 +162,8 @@ a { color: var(--primary); }
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   opacity: 0;
   transition: opacity 0.6s ease;
 }
@@ -228,12 +230,17 @@ body.scene-overlay .scene-bg {
 body.scene-overlay .scene-bg .slideshow,
 body.scene-overlay .scene-bg [data-slideshow] {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  top: 1rem;
+  left: 1rem;
+  right: auto;
+  bottom: 1rem;
+  width: calc(100vw - min(28rem, 34vw) - 3.5rem);
+  height: calc(100vh - 2rem);
   aspect-ratio: auto;
   margin: 0;
-  border-radius: 0;
+  border-radius: 0.85rem;
+  border: 3px solid rgba(255, 255, 255, 0.22);
+  background: #111;
 }
 
 body.scene-overlay .scene-pane {
@@ -274,6 +281,14 @@ body.scene-overlay .scene-pane .nav {
 }
 
 @media (max-width: 899px) {
+  body.scene-overlay .scene-bg .slideshow,
+  body.scene-overlay .scene-bg [data-slideshow] {
+    top: 0.75rem;
+    left: 0.75rem;
+    width: calc(100vw - 1.5rem);
+    height: calc(42vh - 1.15rem);
+  }
+
   body.scene-overlay .scene-pane {
     width: auto;
     margin: 42vh 1rem 1.25rem;
