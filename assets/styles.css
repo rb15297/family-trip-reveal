@@ -280,6 +280,19 @@ body.scene-overlay .scene-pane .nav {
   margin-top: 1rem;
 }
 
+body.scene-overlay .scene-pane .credits {
+  margin-top: 1.25rem;
+}
+
+body.scene-overlay .scene-pane .credits h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+body.scene-overlay .scene-pane .credits ul {
+  margin: 0.55rem 0 0;
+}
+
 @media (max-width: 899px) {
   body.scene-overlay .scene-bg .slideshow,
   body.scene-overlay .scene-bg [data-slideshow] {

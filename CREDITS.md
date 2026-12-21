@@ -2,37 +2,37 @@
 
 Reveal photos are from Wikimedia Commons. Each photo is used under the license listed below.
 
-## La Jolla beach
+## Miami Beach sunrise
 
-- File: `01-la-jolla-beach.jpg`
-- Author: Sergiy Galyonkin
-- File page: https://commons.wikimedia.org/wiki/File:La_Jolla_beach,_San_Diego,_CA_(55314423688).jpg
-- License: CC BY-SA 4.0
+- File: `01-miami-beach-sunrise.jpg`
+- Author: Bjornsphoto
+- File page: https://commons.wikimedia.org/wiki/File:Miami_Beach.jpg
+- License: CC BY-SA 3.0
 
-## Downtown San Diego Skyline from Coronado
+## Lifeguard hut on South Beach at sunrise
 
-- File: `02-downtown-san-diego-skyline.jpg`
-- Author: Erin Asadourian
-- File page: https://commons.wikimedia.org/wiki/File:Downtown_San_Diego_Skyline_from_Coronado.jpg
-- License: CC BY 4.0
+- File: `02-miami-beach-lifeguard-hut.jpg`
+- Author: Matt Kieffer
+- File page: https://commons.wikimedia.org/wiki/File:Lifeguard_Hut_on_South_Beach_at_sunrise_-_Miami,_Florida.jpg
+- License: CC BY-SA 2.0
 
-## Coronado Beach 2018
+## Clearwater Beach pier
 
-- File: `03-coronado-beach.jpg`
-- Author: Antony-22
-- File page: https://commons.wikimedia.org/wiki/File:Coronado_Beach_2018.jpg
-- License: CC BY-SA 4.0
+- File: `03-clearwater-beach-pier.jpg`
+- Author: Michel Rathwell
+- File page: https://commons.wikimedia.org/wiki/File:Clearwater_Beach,_Florida_(35188097760).jpg
+- License: CC BY 2.0
 
-## La Jolla Shores
+## Seven Mile Bridge, Florida Keys
 
-- File: `04-la-jolla-shores.jpg`
-- Author: Don Ramey Logan
-- File page: https://commons.wikimedia.org/wiki/File:La_Jolla_Shores_photo_Don_Ramey_Logan.jpg
-- License: CC BY-SA 4.0
+- File: `04-seven-mile-bridge.jpg`
+- Author: United States Department of Transportation
+- File page: https://commons.wikimedia.org/wiki/File:Seven_Mile_Bridge,_Florida_Keys_aerial_(2003).jpg
+- License: Public domain
 
-## Hotel del Coronado from the beach
+## Fort Zachary Taylor Beach, Key West
 
-- File: `05-hotel-del-coronado.jpg`
-- Author: Beyond My Ken
-- File page: https://commons.wikimedia.org/wiki/File:2019_Hotel_del_Coronado_from_beach.jpg
-- License: CC BY-SA 4.0 / GFDL
+- File: `05-key-west-fort-zachary-taylor-beach.jpg`
+- Author: Julian Lupyan
+- File page: https://commons.wikimedia.org/wiki/File:Fort_Zachary_Taylor_Beach_from_the_West,_Key_West,_Florida.jpg
+- License: CC0

@@ -17,11 +17,11 @@ APP_JS_PATH = ROOT / "assets" / "app.js"
 RESULT_PATH = ROOT / "result.html"
 REVEAL_PATH = ROOT / "reveal.html"
 REVEAL_PHOTOS = [
-    "01-la-jolla-beach.jpg",
-    "02-downtown-san-diego-skyline.jpg",
-    "03-coronado-beach.jpg",
-    "04-la-jolla-shores.jpg",
-    "05-hotel-del-coronado.jpg",
+    "01-miami-beach-sunrise.jpg",
+    "02-miami-beach-lifeguard-hut.jpg",
+    "03-clearwater-beach-pier.jpg",
+    "04-seven-mile-bridge.jpg",
+    "05-key-west-fort-zachary-taylor-beach.jpg",
 ]
 
 QUESTIONS = [
@@ -377,23 +377,31 @@ def main() -> int:
         result_html = RESULT_PATH.read_text(encoding="utf-8")
         if "tripReveal.passed" not in result_html and 'src="./assets/app.js"' not in result_html:
             errors.append("result.html does not read the stored grade")
-        if "reveal/" in result_html or "la-jolla" in result_html.lower():
+        if "reveal/" in result_html or "miami-beach" in result_html.lower():
             errors.append("result.html reveals destination photos too early")
         for photo in REVEAL_PHOTOS:
             if photo in result_html:
                 errors.append(f"result.html includes reveal photo {photo}")
         lowered_result = result_html.lower()
-        if "san diego" in lowered_result:
+        if "florida" in lowered_result or "san diego" in lowered_result:
             errors.append("result.html reveals the destination too early")
 
     if not REVEAL_PATH.is_file():
         errors.append("missing reveal.html")
     else:
         reveal_html = REVEAL_PATH.read_text(encoding="utf-8")
-        if "This year's trip is San Diego" not in reveal_html:
-            errors.append("reveal.html is missing the San Diego reveal heading")
+        if "This year's trip is Florida" not in reveal_html:
+            errors.append("reveal.html is missing the Florida reveal heading")
+        if "scene-overlay" not in reveal_html:
+            errors.append("reveal.html is missing the scene-overlay layout")
+        if "scene-bg" not in reveal_html:
+            errors.append("reveal.html is missing the scene area")
+        if "scene-pane" not in reveal_html:
+            errors.append("reveal.html is missing the reveal pane")
         if "data-slideshow" not in reveal_html:
             errors.append("reveal.html is missing the slideshow mount")
+        if "san diego" in reveal_html.lower() or "la jolla" in reveal_html.lower():
+            errors.append("reveal.html still mentions the previous destination")
         if "data-photos" not in reveal_html:
             errors.append("reveal.html is missing slideshow data-photos")
         if 'src="./assets/slideshow.js"' not in reveal_html and 'src="assets/slideshow.js"' not in reveal_html:

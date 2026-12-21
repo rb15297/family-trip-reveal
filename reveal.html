@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>This year's trip — Family Trip Reveal</title>
-  <link rel="stylesheet" href="./assets/styles.css?v=2">
+  <link rel="stylesheet" href="./assets/styles.css?v=3">
   <script>
     (function () {
       try {
@@ -19,39 +19,39 @@
     })();
   </script>
 </head>
-<body data-page="reveal">
-  <main class="wrap" id="reveal-content" hidden>
-    <header class="hero">
-      <div class="badge">Reveal</div>
-      <h1>This year's trip is San Diego</h1>
-      <p class="tagline">You solved every question.</p>
-    </header>
-
-    <section class="card">
+<body class="scene-overlay" data-page="reveal">
+  <div id="reveal-content" hidden>
+    <div class="scene-bg">
       <div
         data-slideshow
-        data-photos='["./assets/reveal/01-la-jolla-beach.jpg","./assets/reveal/02-downtown-san-diego-skyline.jpg","./assets/reveal/03-coronado-beach.jpg","./assets/reveal/04-la-jolla-shores.jpg","./assets/reveal/05-hotel-del-coronado.jpg"]'
-        data-alt="San Diego vacation photos"
+        data-photos='["./assets/reveal/01-miami-beach-sunrise.jpg","./assets/reveal/02-miami-beach-lifeguard-hut.jpg","./assets/reveal/03-clearwater-beach-pier.jpg","./assets/reveal/04-seven-mile-bridge.jpg","./assets/reveal/05-key-west-fort-zachary-taylor-beach.jpg"]'
+        data-alt="Florida vacation photos"
       ></div>
-      <p>Pack your bags. This year's family trip is San Diego.</p>
+    </div>
+    <aside class="scene-pane">
+      <div class="room-banner">
+        <div class="badge">Reveal</div>
+        <h1>This year's trip is Florida</h1>
+        <p class="tagline">You solved every question.</p>
+      </div>
+      <p>Pack your bags. This year's family trip is Florida.</p>
       <div class="nav">
         <a class="btn" href="index.html" data-restart="index.html">Start over</a>
         <a class="btn accent" href="./CREDITS.md">Photo credits</a>
       </div>
-    </section>
-
-    <section class="card credits">
-      <h2>Photo credits</h2>
-      <p class="muted">Reveal photos are from Wikimedia Commons. Full details are in <a href="./CREDITS.md">CREDITS.md</a>.</p>
-      <ul>
-        <li>La Jolla beach — Sergiy Galyonkin, CC BY-SA 4.0</li>
-        <li>Downtown San Diego skyline — Erin Asadourian, CC BY 4.0</li>
-        <li>Coronado Beach — Antony-22, CC BY-SA 4.0</li>
-        <li>La Jolla Shores — Don Ramey Logan, CC BY-SA 4.0</li>
-        <li>Hotel del Coronado — Beyond My Ken, CC BY-SA 4.0 / GFDL</li>
-      </ul>
-    </section>
-  </main>
+      <section class="credits">
+        <h2>Photo credits</h2>
+        <p class="muted">Reveal photos are from Wikimedia Commons. Full details are in <a href="./CREDITS.md">CREDITS.md</a>.</p>
+        <ul>
+          <li>Miami Beach sunrise — Bjornsphoto, CC BY-SA 3.0</li>
+          <li>South Beach lifeguard hut — Matt Kieffer, CC BY-SA 2.0</li>
+          <li>Clearwater Beach pier — Michel Rathwell, CC BY 2.0</li>
+          <li>Seven Mile Bridge — United States Department of Transportation, public domain</li>
+          <li>Fort Zachary Taylor Beach — Julian Lupyan, CC0</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
   <script src="./assets/slideshow.js"></script>
   <script src="./assets/app.js"></script>
 </body>
