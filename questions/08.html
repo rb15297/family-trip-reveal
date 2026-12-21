@@ -6,31 +6,34 @@
   <title>Hilton Head — Family Trip Reveal</title>
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
-<body>
-  <main class="wrap">
-    <header class="hero">
+<body class="scene-overlay">
+  <div class="scene-bg">
+    <div
+      data-slideshow
+      data-photos='["../assets/trips/hilton-head/01.jpg","../assets/trips/hilton-head/02.jpg","../assets/trips/hilton-head/03.jpg","../assets/trips/hilton-head/04.jpg","../assets/trips/hilton-head/05.jpg","../assets/trips/hilton-head/06.jpg","../assets/trips/hilton-head/07.jpg","../assets/trips/hilton-head/08.jpg","../assets/trips/hilton-head/09.jpg","../assets/trips/hilton-head/10.jpg","../assets/trips/hilton-head/11.jpg","../assets/trips/hilton-head/12.jpg","../assets/trips/hilton-head/13.jpg"]'
+      data-alt="Hilton Head trip photos"
+    ></div>
+  </div>
+  <aside class="scene-pane">
+    <div class="room-banner">
       <div class="badge">Question 8 of 13</div>
       <h1>Hilton Head</h1>
       <p class="tagline">Family Trip Reveal</p>
-    </header>
-
-    <section class="card">
-      <div
-        data-slideshow
-        data-photos='["../assets/trips/hilton-head/01.jpg","../assets/trips/hilton-head/02.jpg","../assets/trips/hilton-head/03.jpg","../assets/trips/hilton-head/04.jpg","../assets/trips/hilton-head/05.jpg","../assets/trips/hilton-head/06.jpg","../assets/trips/hilton-head/07.jpg","../assets/trips/hilton-head/08.jpg","../assets/trips/hilton-head/09.jpg","../assets/trips/hilton-head/10.jpg","../assets/trips/hilton-head/11.jpg","../assets/trips/hilton-head/12.jpg","../assets/trips/hilton-head/13.jpg"]'
-        data-alt="Hilton Head trip photos"
-      ></div>
-      <h2 class="question-text">What did we see when we walked to the beach?</h2>
-      <form class="answer-form" action="#" method="get" data-question="8" data-next="09.html">
-        <label for="answer">Your answer</label>
-        <input id="answer" name="answer" type="text" autocomplete="off">
-        <div class="nav">
-          <span></span>
-          <button class="btn accent" type="button" disabled>Continue</button>
-        </div>
-      </form>
-    </section>
-  </main>
+    </div>
+    <h2 class="question-text">What did we see when we walked to the beach?</h2>
+    <form class="answer-form" action="#" method="get" data-question="8" data-next="09.html">
+      <div class="choices" role="group" aria-label="Answer choices">
+        <button type="button" class="choice" data-choice="Sea turtle" aria-pressed="false">Sea turtle</button>
+        <button type="button" class="choice" data-choice="Pelican" aria-pressed="false">Pelican</button>
+        <button type="button" class="choice" data-choice="Crab" aria-pressed="false">Crab</button>
+        <button type="button" class="choice" data-choice="Alligator" aria-pressed="false">Alligator</button>
+      </div>
+      <div class="nav">
+        <span></span>
+        <button class="btn accent" type="button" disabled>Continue</button>
+      </div>
+    </form>
+  </aside>
   <script src="../assets/slideshow.js"></script>
   <script src="../assets/app.js"></script>
 </body>

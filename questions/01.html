@@ -6,31 +6,34 @@
   <title>St. Pete — Family Trip Reveal</title>
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
-<body>
-  <main class="wrap">
-    <header class="hero">
+<body class="scene-overlay">
+  <div class="scene-bg">
+    <div
+      data-slideshow
+      data-photos='["../assets/trips/st-pete-2020/01.jpg","../assets/trips/st-pete-2020/02.jpg","../assets/trips/st-pete-2020/03.jpg","../assets/trips/st-pete-2020/04.jpg","../assets/trips/st-pete-2020/05.jpg","../assets/trips/st-pete-2020/06.jpg","../assets/trips/st-pete-2020/07.jpg","../assets/trips/st-pete-2020/08.jpg","../assets/trips/st-pete-2020/09.jpg"]'
+      data-alt="St. Pete trip photos"
+    ></div>
+  </div>
+  <aside class="scene-pane">
+    <div class="room-banner">
       <div class="badge">Question 1 of 13</div>
       <h1>St. Pete</h1>
       <p class="tagline">Family Trip Reveal</p>
-    </header>
-
-    <section class="card">
-      <div
-        data-slideshow
-        data-photos='["../assets/trips/st-pete-2020/01.jpg","../assets/trips/st-pete-2020/02.jpg","../assets/trips/st-pete-2020/03.jpg","../assets/trips/st-pete-2020/04.jpg","../assets/trips/st-pete-2020/05.jpg","../assets/trips/st-pete-2020/06.jpg","../assets/trips/st-pete-2020/07.jpg","../assets/trips/st-pete-2020/08.jpg","../assets/trips/st-pete-2020/09.jpg"]'
-        data-alt="St. Pete trip photos"
-      ></div>
-      <h2 class="question-text">What hotel did we stay at?</h2>
-      <form class="answer-form" action="#" method="get" data-question="1" data-next="02.html">
-        <label for="answer">Your answer</label>
-        <input id="answer" name="answer" type="text" autocomplete="off">
-        <div class="nav">
-          <span></span>
-          <button class="btn accent" type="button" disabled>Continue</button>
-        </div>
-      </form>
-    </section>
-  </main>
+    </div>
+    <h2 class="question-text">What hotel did we stay at?</h2>
+    <form class="answer-form" action="#" method="get" data-question="1" data-next="02.html">
+      <div class="choices" role="group" aria-label="Answer choices">
+        <button type="button" class="choice" data-choice="Hilton Garden Inn" aria-pressed="false">Hilton Garden Inn</button>
+        <button type="button" class="choice" data-choice="Postcard Inn" aria-pressed="false">Postcard Inn</button>
+        <button type="button" class="choice" data-choice="Beachcomber Resort" aria-pressed="false">Beachcomber Resort</button>
+        <button type="button" class="choice" data-choice="TradeWinds Island Resort" aria-pressed="false">TradeWinds Island Resort</button>
+      </div>
+      <div class="nav">
+        <span></span>
+        <button class="btn accent" type="button" disabled>Continue</button>
+      </div>
+    </form>
+  </aside>
   <script src="../assets/slideshow.js"></script>
   <script src="../assets/app.js"></script>
 </body>

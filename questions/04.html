@@ -6,31 +6,34 @@
   <title>Grand Canyon — Family Trip Reveal</title>
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
-<body>
-  <main class="wrap">
-    <header class="hero">
+<body class="scene-overlay">
+  <div class="scene-bg">
+    <div
+      data-slideshow
+      data-photos='["../assets/trips/grand-canyon/01.jpg","../assets/trips/grand-canyon/02.jpg","../assets/trips/grand-canyon/03.jpg","../assets/trips/grand-canyon/04.jpg","../assets/trips/grand-canyon/05.jpg","../assets/trips/grand-canyon/06.jpg","../assets/trips/grand-canyon/07.jpg","../assets/trips/grand-canyon/08.jpg"]'
+      data-alt="Grand Canyon trip photos"
+    ></div>
+  </div>
+  <aside class="scene-pane">
+    <div class="room-banner">
       <div class="badge">Question 4 of 13</div>
       <h1>Grand Canyon</h1>
       <p class="tagline">Family Trip Reveal</p>
-    </header>
-
-    <section class="card">
-      <div
-        data-slideshow
-        data-photos='["../assets/trips/grand-canyon/01.jpg","../assets/trips/grand-canyon/02.jpg","../assets/trips/grand-canyon/03.jpg","../assets/trips/grand-canyon/04.jpg","../assets/trips/grand-canyon/05.jpg","../assets/trips/grand-canyon/06.jpg","../assets/trips/grand-canyon/07.jpg","../assets/trips/grand-canyon/08.jpg"]'
-        data-alt="Grand Canyon trip photos"
-      ></div>
-      <h2 class="question-text">What was the name of the dam we stopped at?</h2>
-      <form class="answer-form" action="#" method="get" data-question="4" data-next="05.html">
-        <label for="answer">Your answer</label>
-        <input id="answer" name="answer" type="text" autocomplete="off">
-        <div class="nav">
-          <span></span>
-          <button class="btn accent" type="button" disabled>Continue</button>
-        </div>
-      </form>
-    </section>
-  </main>
+    </div>
+    <h2 class="question-text">What was the name of the dam we stopped at?</h2>
+    <form class="answer-form" action="#" method="get" data-question="4" data-next="05.html">
+      <div class="choices" role="group" aria-label="Answer choices">
+        <button type="button" class="choice" data-choice="Glen Canyon Dam" aria-pressed="false">Glen Canyon Dam</button>
+        <button type="button" class="choice" data-choice="Parker Dam" aria-pressed="false">Parker Dam</button>
+        <button type="button" class="choice" data-choice="Davis Dam" aria-pressed="false">Davis Dam</button>
+        <button type="button" class="choice" data-choice="Hoover Dam" aria-pressed="false">Hoover Dam</button>
+      </div>
+      <div class="nav">
+        <span></span>
+        <button class="btn accent" type="button" disabled>Continue</button>
+      </div>
+    </form>
+  </aside>
   <script src="../assets/slideshow.js"></script>
   <script src="../assets/app.js"></script>
 </body>

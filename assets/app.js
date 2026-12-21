@@ -158,11 +158,17 @@
     return String(value == null ? "" : value).trim().length > 0;
   }
 
+  function choiceValue(button) {
+    return String(
+      button.getAttribute("data-choice") || button.textContent || ""
+    ).trim();
+  }
+
   function initQuestionPage() {
     var form = document.querySelector(".answer-form");
-    var input = document.getElementById("answer");
     var button = document.querySelector("button.btn.accent");
-    if (!form || !input || !button) {
+    var choices = form ? form.querySelectorAll(".choice") : [];
+    if (!form || !button || choices.length === 0) {
       return;
     }
 
@@ -176,23 +182,32 @@
       return;
     }
 
+    var selected = "";
     var stored = readAnswer(questionNumber);
-    if (stored.raw) {
-      input.value = stored.raw;
+
+    function markSelected(value) {
+      selected = String(value == null ? "" : value).trim();
+      for (var i = 0; i < choices.length; i += 1) {
+        var isSelected = choiceValue(choices[i]) === selected;
+        choices[i].classList.toggle("selected", isSelected);
+        choices[i].setAttribute("aria-pressed", isSelected ? "true" : "false");
+      }
     }
 
     function syncContinueState() {
-      button.disabled = !hasAnswerText(input.value);
+      button.disabled = !hasAnswerText(selected);
     }
 
     function submitAnswer() {
-      if (!hasAnswerText(input.value)) {
+      if (!hasAnswerText(selected)) {
         syncContinueState();
-        input.focus();
+        if (choices[0]) {
+          choices[0].focus();
+        }
         return;
       }
 
-      saveAnswer(questionNumber, input.value);
+      saveAnswer(questionNumber, selected);
 
       if (questionNumber === QUESTION_COUNT) {
         gradeAll();
@@ -205,8 +220,21 @@
       }
     }
 
+    if (stored.raw) {
+      markSelected(stored.raw);
+    } else {
+      markSelected("");
+    }
+
     syncContinueState();
-    input.addEventListener("input", syncContinueState);
+
+    for (var i = 0; i < choices.length; i += 1) {
+      choices[i].addEventListener("click", function (event) {
+        markSelected(choiceValue(event.currentTarget));
+        syncContinueState();
+      });
+    }
+
     button.addEventListener("click", submitAnswer);
     form.addEventListener("submit", function (event) {
       event.preventDefault();

@@ -6,31 +6,34 @@
   <title>Glacier — Family Trip Reveal</title>
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
-<body>
-  <main class="wrap">
-    <header class="hero">
+<body class="scene-overlay">
+  <div class="scene-bg">
+    <div
+      data-slideshow
+      data-photos='["../assets/trips/glacier/01.jpg","../assets/trips/glacier/02.jpg","../assets/trips/glacier/03.jpg","../assets/trips/glacier/04.jpg","../assets/trips/glacier/05.jpg","../assets/trips/glacier/06.jpg","../assets/trips/glacier/07.jpg","../assets/trips/glacier/08.jpg","../assets/trips/glacier/09.jpg","../assets/trips/glacier/10.jpg","../assets/trips/glacier/11.jpg","../assets/trips/glacier/12.jpg"]'
+      data-alt="Glacier trip photos"
+    ></div>
+  </div>
+  <aside class="scene-pane">
+    <div class="room-banner">
       <div class="badge">Question 13 of 13</div>
       <h1>Glacier</h1>
       <p class="tagline">Family Trip Reveal</p>
-    </header>
-
-    <section class="card">
-      <div
-        data-slideshow
-        data-photos='["../assets/trips/glacier/01.jpg","../assets/trips/glacier/02.jpg","../assets/trips/glacier/03.jpg","../assets/trips/glacier/04.jpg","../assets/trips/glacier/05.jpg","../assets/trips/glacier/06.jpg","../assets/trips/glacier/07.jpg","../assets/trips/glacier/08.jpg","../assets/trips/glacier/09.jpg","../assets/trips/glacier/10.jpg","../assets/trips/glacier/11.jpg","../assets/trips/glacier/12.jpg"]'
-        data-alt="Glacier trip photos"
-      ></div>
-      <h2 class="question-text">Why was it sooo smoky?</h2>
-      <form class="answer-form" action="#" method="get" data-question="13" data-next="../result.html">
-        <label for="answer">Your answer</label>
-        <input id="answer" name="answer" type="text" autocomplete="off">
-        <div class="nav">
-          <span></span>
-          <button class="btn accent" type="button" disabled>Continue</button>
-        </div>
-      </form>
-    </section>
-  </main>
+    </div>
+    <h2 class="question-text">Why was it sooo smoky?</h2>
+    <form class="answer-form" action="#" method="get" data-question="13" data-next="../result.html">
+      <div class="choices" role="group" aria-label="Answer choices">
+        <button type="button" class="choice" data-choice="Campfires" aria-pressed="false">Campfires</button>
+        <button type="button" class="choice" data-choice="Wildfires" aria-pressed="false">Wildfires</button>
+        <button type="button" class="choice" data-choice="Fog" aria-pressed="false">Fog</button>
+        <button type="button" class="choice" data-choice="Dust storms" aria-pressed="false">Dust storms</button>
+      </div>
+      <div class="nav">
+        <span></span>
+        <button class="btn accent" type="button" disabled>Continue</button>
+      </div>
+    </form>
+  </aside>
   <script src="../assets/slideshow.js"></script>
   <script src="../assets/app.js"></script>
 </body>

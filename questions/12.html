@@ -6,31 +6,34 @@
   <title>Puerto Rico 2026 — Family Trip Reveal</title>
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
-<body>
-  <main class="wrap">
-    <header class="hero">
+<body class="scene-overlay">
+  <div class="scene-bg">
+    <div
+      data-slideshow
+      data-photos='["../assets/trips/puerto-rico-2026/01.jpg","../assets/trips/puerto-rico-2026/02.jpg"]'
+      data-alt="Puerto Rico 2026 trip photos"
+    ></div>
+  </div>
+  <aside class="scene-pane">
+    <div class="room-banner">
       <div class="badge">Question 12 of 13</div>
       <h1>Puerto Rico 2026</h1>
       <p class="tagline">Family Trip Reveal</p>
-    </header>
-
-    <section class="card">
-      <div
-        data-slideshow
-        data-photos='["../assets/trips/puerto-rico-2026/01.jpg","../assets/trips/puerto-rico-2026/02.jpg"]'
-        data-alt="Puerto Rico 2026 trip photos"
-      ></div>
-      <h2 class="question-text">Where is everyone's favorite place to vacation?</h2>
-      <form class="answer-form" action="#" method="get" data-question="12" data-next="13.html">
-        <label for="answer">Your answer</label>
-        <input id="answer" name="answer" type="text" autocomplete="off">
-        <div class="nav">
-          <span></span>
-          <button class="btn accent" type="button" disabled>Continue</button>
-        </div>
-      </form>
-    </section>
-  </main>
+    </div>
+    <h2 class="question-text">Where is everyone's favorite place to vacation?</h2>
+    <form class="answer-form" action="#" method="get" data-question="12" data-next="13.html">
+      <div class="choices" role="group" aria-label="Answer choices">
+        <button type="button" class="choice" data-choice="Florida" aria-pressed="false">Florida</button>
+        <button type="button" class="choice" data-choice="California" aria-pressed="false">California</button>
+        <button type="button" class="choice" data-choice="Hawaii" aria-pressed="false">Hawaii</button>
+        <button type="button" class="choice" data-choice="Puerto Rico" aria-pressed="false">Puerto Rico</button>
+      </div>
+      <div class="nav">
+        <span></span>
+        <button class="btn accent" type="button" disabled>Continue</button>
+      </div>
+    </form>
+  </aside>
   <script src="../assets/slideshow.js"></script>
   <script src="../assets/app.js"></script>
 </body>
